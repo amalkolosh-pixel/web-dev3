@@ -1,148 +1,148 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Library Hub | Registration</title>
 
-<title>Register</title>
-
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/webp" href="./images/icon.webp">
 </head>
-
 
 <body>
 
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shelf.html">Shelf</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="registration.html">Register</a>
+        <a href="contacts.html">Contacts</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Library Membership Registration</h1>
+
+        <p>
+            Become a member of E-Library Hub and enjoy access to thousands of books,
+            research materials, and digital learning resources.
+        </p>
+    </header>
+
+    <!-- Registration Form -->
+    <form>
+
+        <label for="fullname">Full Name</label>
+        <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+            required>
+
+        <label for="email">Email Address</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required>
+
+        <label for="password">Password</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+            required>
+
+        <label for="dob">Date of Birth</label>
+        <input
+            type="date"
+            id="dob"
+            name="dob"
+            required>
+
+        <label for="phone">Phone Number</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="e.g. 0700123456"
+            required>
+
+        <label>Gender</label>
+
+        <div class="radio-group">
+
+            <label>
+                <input type="radio" name="gender" value="Male">
+                Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Female">
+                Female
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Other">
+                Other
+            </label>
+
+        </div>
+
+        <label for="genre">Favourite Genre</label>
+
+        <select id="genre" name="genre">
+
+            <option value="">-- Select a Genre --</option>
+            <option>Technology</option>
+            <option>History</option>
+            <option>Fiction</option>
+            <option>Science</option>
+            <option>Biography</option>
+            <option>Business</option>
+
+        </select>
+
+        <label for="comments">Comments</label>
+
+        <textarea
+            id="comments"
+            name="comments"
+            rows="5"
+            placeholder="Tell us about your reading interests..."></textarea>
 
-<h1>Library Membership Registration</h1>
+        <input type="submit" value="Register">
 
+        <input type="reset" value="Clear Form">
 
-<nav>
+    </form>
 
-<a href="index.html">Home</a> |
-<a href="shelf.html">Shelf</a> |
-<a href="registration.html">Register</a>
-<a href="contacts.html">Contacts</a>
+    <!-- Information Card -->
+    <section class="card">
 
-</nav>
+        <h2>Membership Benefits</h2>
 
+        <p>
+            ✔ Borrow up to 3 books at a time.<br>
+            ✔ Access digital learning resources.<br>
+            ✔ Receive updates on new arrivals.<br>
+            ✔ Participate in library events and workshops.
+        </p>
 
-<hr>
+    </section>
 
+    <!-- Footer -->
+    <footer>
 
+        <p>&copy; 2026 E-Library Hub | Empowering Learning Through Knowledge</p>
 
-<form>
-
-
-<label>
-Full Name:
-</label>
-
-<input type="text">
-
-
-<br><br>
-
-
-
-<label>
-Email:
-</label>
-
-<input type="email">
-
-
-<br><br>
-
-
-
-<label>
-Password:
-</label>
-
-<input type="password">
-
-
-<br><br>
-
-
-
-<label>
-Date of Birth:
-</label>
-
-<input type="date">
-
-
-<br><br>
-
-
-
-<label>
-Phone Number:
-</label>
-
-<input type="number">
-
-
-<br><br>
-
-
-Gender:
-
-<br>
-
-<input type="radio" name="gender">
-Male
-
-<input type="radio" name="gender">
-Female
-
-
-<br><br>
-
-
-
-Favourite Genre:
-
-<select>
-
-<option>Technology</option>
-
-<option>History</option>
-
-<option>Fiction</option>
-
-<option>Science</option>
-
-</select>
-
-
-<br><br>
-
-
-
-<label>
-Comments:
-</label>
-
-<br>
-
-<textarea rows="5" cols="30">
-
-</textarea>
-
-
-<br><br>
-
-
-
-<input type="submit" value="Register">
-
-
-<input type="reset" value="Clear">
-
-
-</form>
-
+    </footer>
 
 </body>
 
