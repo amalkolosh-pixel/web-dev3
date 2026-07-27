@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>E-Library Hub | Book Shelf</title>
 
-    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/webp" href="./images/icon.webp">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -24,23 +24,27 @@
 
     <!-- Header -->
     <header>
+
         <h1>Library Book Shelf</h1>
 
         <p>
-            Browse our collection of popular books available for borrowing and
-            academic research.
+            Browse our collection of popular books available for borrowing,
+            research, and academic study.
         </p>
+
     </header>
 
-    <!-- Book Collection -->
+    <!-- Available Books -->
     <section>
+
+        <h2>Available Books</h2>
 
         <table>
 
             <tr>
                 <th>Book Title</th>
                 <th>Author</th>
-                <th>Availability</th>
+                <th>Status</th>
             </tr>
 
             <tr>
@@ -62,14 +66,14 @@
             </tr>
 
             <tr>
-                <td>Educated</td>
-                <td>Tara Westover</td>
+                <td>Things Fall Apart</td>
+                <td>Chinua Achebe</td>
                 <td>Available</td>
             </tr>
 
             <tr>
-                <td>Things Fall Apart</td>
-                <td>Chinua Achebe</td>
+                <td>Educated</td>
+                <td>Tara Westover</td>
                 <td>Available</td>
             </tr>
 
@@ -83,17 +87,35 @@
         <h2>Borrowing Guidelines</h2>
 
         <p>
-            Members may borrow up to three books at a time for a period of
-            two weeks. Books should be returned on or before the due date to
-            avoid late return penalties.
+            Members may borrow up to three books at a time for a period
+            of two weeks. Books returned late may attract overdue penalties.
         </p>
+
+        <button id="infoBtn">Show Library Rules</button>
+
+        <p id="extraInfo" style="display: none;">
+
+            ✔ Present your membership card before borrowing.<br>
+            ✔ Return books on or before the due date.<br>
+            ✔ Lost or damaged books must be replaced.<br>
+            ✔ Reference books cannot be borrowed.<br>
+            ✔ Maintain silence while in the library.
+
+        </p>
+
+        <br>
+
+        <button class="colorBtn">Highlight Guidelines</button>
 
     </section>
 
     <!-- Footer -->
     <footer>
 
-        <p>&copy; 2026 E-Library Hub | Empowering Learning Through Knowledge</p>
+        <p>
+            &copy; 2026 E-Library Hub |
+            Empowering Learning Through Knowledge
+        </p>
 
     </footer>
 

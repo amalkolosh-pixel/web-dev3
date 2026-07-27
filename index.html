@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>E-Library Hub | Home</title>
 
-    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/webp" href="./images/icon.webp">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -24,29 +24,40 @@
 
     <!-- Header -->
     <header>
+
         <h1>Welcome to E-Library Hub</h1>
 
+        <!-- JavaScript Welcome Message -->
+        <h2 id="welcomeMessage"></h2>
+
         <p>
-            Discover thousands of books, research materials, and learning resources
-            designed to support students, researchers, and lifelong learners.
+            Discover thousands of books, research materials, journals,
+            and digital resources designed to support students,
+            researchers, and lifelong learners.
         </p>
+
     </header>
 
     <!-- Hero Image -->
     <section>
-        <img src="./images/library.avif" alt="Library Interior">
+
+        <img src="./images/library.avif"
+             alt="Library Interior">
+
     </section>
 
-    <!-- Services Card -->
+    <!-- Library Services -->
     <section class="card">
 
         <h2>Our Library Services</h2>
 
         <ol>
+
             <li>Book Lending Services</li>
             <li>Research Support</li>
             <li>Educational Assistance</li>
             <li>Computer and Internet Access</li>
+
         </ol>
 
     </section>
@@ -88,17 +99,43 @@
         <h2>Why Choose Our Library?</h2>
 
         <p>
-            Our library provides a peaceful learning environment with access to
-            academic books, digital resources, research databases, and experienced
-            librarians who are ready to assist you throughout your academic journey.
+            Our library provides a peaceful learning environment with
+            academic books, digital collections, research databases,
+            experienced librarians, and modern study spaces that help
+            students achieve academic excellence.
         </p>
+
+        <!-- Interactive Button -->
+        <button id="infoBtn">Show More</button>
+
+        <!-- Hidden Content -->
+        <p id="extraInfo" style="display: none;">
+
+            Members enjoy:
+
+            <br><br>
+
+            ✔ Free Wi-Fi throughout the library.<br>
+            ✔ Access to thousands of eBooks.<br>
+            ✔ Online research journals.<br>
+            ✔ Private study rooms.<br>
+            ✔ Weekly academic workshops.<br>
+            ✔ Computer laboratory access.
+
+        </p>
+
+        <br>
+
 
     </section>
 
     <!-- Footer -->
     <footer>
 
-        <p>&copy; 2026 E-Library Hub | Empowering Learning Through Knowledge</p>
+        <p>
+            &copy; 2026 E-Library Hub |
+            Empowering Learning Through Knowledge
+        </p>
 
     </footer>
 
